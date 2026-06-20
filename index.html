@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Father's Day Magic ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Upload Page -->
+
+<div id="uploadPage">
+
+    <h1>❤️ Father's Day Magic ❤️</h1>
+
+    <p>Upload 5 photos of your father</p>
+
+    <input
+        type="file"
+        id="photoUpload"
+        multiple
+        accept="image/*"
+    >
+
+    <br><br>
+
+    <button onclick="startMagic()">
+        Start Surprise ✨
+    </button>
+
+</div>
+
+
+<!-- Letter Page -->
+
+<div id="letterPage" class="hidden">
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+    </div>
+
+    <div id="letter" class="hidden">
+
+        <h1>Happy Father's Day Appa ❤️</h1>
+
+        <p>
+            Thank you for everything.
+        </p>
+
+        <button onclick="showMagicPage()">
+            Click Here For Magic ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Magic Page -->
+
+<div id="magicPage" class="hidden">
+
+    <h1>✨ Magical Memories ✨</h1>
+
+    <div class="items">
+
+        <button onclick="showPhoto(0)">🌸 Flower</button>
+
+        <button onclick="showPhoto(1)">⭐ Star</button>
+
+        <button onclick="showPhoto(2)">😊 Smile</button>
+
+        <button onclick="showPhoto(3)">❤️ Heart</button>
+
+        <button onclick="showPhoto(4)">🌙 Moon</button>
+
+    </div>
+
+    <div id="polaroid" class="polaroid hidden">
+
+        <img id="photo">
+
+        <p id="caption"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
